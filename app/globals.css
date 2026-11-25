@@ -15,7 +15,12 @@ body {
 .container {
   max-width: 720px;
   padding: 2rem 1.5rem;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
   text-align: center;
 }
 
