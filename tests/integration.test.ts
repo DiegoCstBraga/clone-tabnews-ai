@@ -46,7 +46,7 @@ describe("home", () => {
     const response = await fetch(BASE_URL);
     const html = await response.text();
 
-    expect(html).toContain("Trabalho em andamento");
+    expect(html).toMatch(/<h1[^>]*>Trabalho em andamento<\/h1>/);
   });
 });
 
